@@ -41,7 +41,8 @@ in
       gsc = "git switch --create";
       gsd = "git switch $(git_develop_branch)";
       gsm = "git switch $(git_main_branch)";
-      gst = "git status --untracked-files";
+      gst = "git status";
+      gstuf = "git status --untracked-files";
       gtd = "git tag --delete";
       h = "hermes";
       j = "just";
