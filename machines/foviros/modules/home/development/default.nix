@@ -2,7 +2,6 @@
   imports = [
     # ./llama-cpp.nix
     # ./neovide.nix
-    # ./sui.nix
     # ./vscodium.nix
     ./android.nix
     ./cloudflared.nix

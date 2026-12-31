@@ -1,10 +1,5 @@
 { inputs, ... }: {
   nixpkgs.overlays = [
-    # (_final: prev: {
-    #   sui = prev.callPackage ../../pkgs/sui {
-    #     platform = prev.stdenv.hostPlatform;
-    #   };
-    # })
     (_final: prev: {
       stable-motrix-next = import inputs.nixpkgs-stable-motrix-next { system = prev.system; };
       stable2505 = import inputs.nixpkgs-25-05 { system = prev.system; };
