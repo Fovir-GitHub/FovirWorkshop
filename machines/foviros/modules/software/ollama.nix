@@ -12,6 +12,7 @@
       "cuda_crt"
       "cuda_cudart"
       "cuda_nvcc"
+      "cuda_nvml_dev"
       "cuda_nvrtc"
       "libcublas"
       "libnvvm"
@@ -27,11 +28,7 @@
     environmentVariables.OLLAMA_THREADS = "12";
     host = "0.0.0.0";
     loadModels = [
-      "gemma3:12b"
-      "gemma4:26b"
       "gpt-oss:20b"
-      "nomic-embed-text:v1.5"
-      "qwen2.5-coder:32b-instruct-q3_K_S"
       "qwen3-coder:30b-a3b-q4_K_M"
       "qwen3-vl:30b"
       "qwen3.5:27b"
